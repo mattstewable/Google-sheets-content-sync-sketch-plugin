@@ -132,28 +132,3 @@ Another use case, is having different versions of text across different sheets, 
 3. That's it...
 
 
-## Contribute
-
-This plugin is in active development.
-
-Pull requests are welcome and please submit bugs 🐛.
-
-## Contact
-
-* Email <david@williames.com>
-* Follow [@davidwilliames](https://twitter.com/davidwilliames) on Twitter
-
-[![Twitter Follow](https://img.shields.io/twitter/follow/davidwilliames.svg?style=social&label=Follow)]()
-
----
-
-Check out my other Sketch Plugins:
-* [Nudge Resize](https://github.com/DWilliames/nudge-resize-sketch-plugin)
-* [Nudge Corner Radius](https://github.com/DWilliames/nudge-corner-radius-sketch-plugin)
-* [📕 PDF Export](https://github.com/DWilliames/PDF-export-sketch-plugin)
-
-If you find this plugin helpful, consider shouting me coffee ☕️ via [PayPal](https://www.paypal.me/dtw/5)
-
-<a href="https://www.paypal.me/dtw/5">
-  <img width="160" height="41" src="images/paypal-badge.png" >
-</a>
