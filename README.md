@@ -129,6 +129,6 @@ Another use case, is having different versions of text across different sheets, 
 
 1. Download the plugin
 2. Double-click the file, 'Google sheets content sync.sketchplugin'
-3. That's it...
+3. That's it
 
 
